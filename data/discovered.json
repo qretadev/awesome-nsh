@@ -10,7 +10,7 @@
     {
       "repo": "ahonn/GRKit",
       "url": "https://github.com/ahonn/GRKit",
-      "evidence": "Cargo.toml (nsh-core)",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
       "discovered_at": "2026-12-10",
       "description": "Film looks, XPan crops, and date Imprint for RICOH GR III, GR IIIx, and GR IV. Runs from the SD card, no firmware flashing."
     },
@@ -148,6 +148,13 @@
       "description": ""
     },
     {
+      "repo": "GrinZero/super-looi",
+      "url": "https://github.com/GrinZero/super-looi",
+      "description": "Turn your iOS or Android phone into an expressive AI desk companion with live voice, an on-device agent, Linux tools, smart home control, and LOOI Bluetooth dock support.",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-13"
+    },
+    {
       "repo": "hsingjui/pilo",
       "url": "https://github.com/hsingjui/pilo",
       "evidence": "Cargo.toml (nsh-core)",
@@ -213,7 +220,7 @@
     {
       "repo": "JetSquirrel/nsh-graph",
       "url": "https://github.com/JetSquirrel/nsh-graph",
-      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "evidence": "nsh.json",
       "discovered_at": "2026-12-10",
       "description": "An interactive network graph view for Native Shell (NSH)."
     },
@@ -309,6 +316,13 @@
       "description": "Curated information about every package on Nix!"
     },
     {
+      "repo": "openBitFun/OpenBitFun",
+      "url": "https://github.com/openBitFun/OpenBitFun",
+      "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "discovered_at": "2026-12-13"
+    },
+    {
       "repo": "pansy-ai/pansy",
       "url": "https://github.com/pansy-ai/pansy",
       "evidence": "Cargo.toml (nsh-core)",
@@ -318,7 +332,7 @@
     {
       "repo": "quailyquaily/mistermorph",
       "url": "https://github.com/quailyquaily/mistermorph",
-      "evidence": "Cargo.toml (nsh-core) + nsh.json",
+      "evidence": "nsh.json",
       "discovered_at": "2026-12-10",
       "description": "Unified Agent + reusable Go agent core."
     },
@@ -362,7 +376,7 @@
       "url": "https://github.com/vibex-ai/vibex",
       "evidence": "Cargo.toml (nsh-core)",
       "discovered_at": "2026-12-10",
-      "description": "Your agents. Your workspace. Your control—from prompt to commit, desktop to mobile. Works with Codex, Claude Code, OpenCode, Pi, Grok, DeepSeek Harness, Antigravity, and many more through ACP."
+      "description": "Your agents. Your workspace. Your control—from prompt to commit, desktop to terminal to mobile. Works with Codex, Claude Code, OpenCode, Pi, Grok, DeepSeek Harness, Antigravity, and many more through ACP."
     },
     {
       "repo": "vicanso/diving-rs",

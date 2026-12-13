@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "gh-release:longbridge/nsh:nightly:2026-12-12",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh nightly 2026-12-12 (4a2c696)",
+      "url": "https://github.com/longbridge/nsh/releases/tag/nightly",
+      "summary": "The latest main, built 2026-12-12 from 4a2c696. It is rebuilt every night that main changes.",
+      "published_at": "2026-12-12T21:51:06Z"
+    },
+    {
       "id": "gh-repo:native-shell/setup-nsh",
       "kind": "repo",
       "source": "GitHub",
@@ -59,6 +69,16 @@
       "url": "https://github.com/longbridge/nsh/releases/tag/nightly",
       "summary": "The latest main, built 2026-12-09 from 3e06f36. It is rebuilt every night that main changes.",
       "published_at": "2026-12-09T06:50:30Z"
+    },
+    {
+      "id": "gh-repo:eeee0717/nsh-neobrutalism",
+      "kind": "repo",
+      "source": "GitHub",
+      "repo": "eeee0717/nsh-neobrutalism",
+      "title": "eeee0717/nsh-neobrutalism",
+      "url": "https://github.com/eeee0717/nsh-neobrutalism",
+      "summary": "Neobrutalism UI component package for Native Shell (longbridge/nsh), ported from ekmas/neobrutalism-components",
+      "published_at": "2026-12-09T06:20:19Z"
     },
     {
       "id": "gh-release:longbridge/nsh:v0.9.0:2026-12-09",
