@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "gh-release:longbridge/nsh:nightly:2026-12-13",
+      "kind": "release",
+      "source": "GitHub",
+      "repo": "longbridge/nsh",
+      "title": "nsh nightly 2026-12-13 (edf8be2)",
+      "url": "https://github.com/longbridge/nsh/releases/tag/nightly",
+      "summary": "The latest main, built 2026-12-13 from edf8be2. It is rebuilt every night that main changes.",
+      "published_at": "2026-12-13T21:43:31Z"
+    },
+    {
       "id": "gh-release:longbridge/nsh:nightly:2026-12-12",
       "kind": "release",
       "source": "GitHub",

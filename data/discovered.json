@@ -24,7 +24,7 @@
     {
       "repo": "aimpact-inc/repo-harness",
       "url": "https://github.com/aimpact-inc/repo-harness",
-      "evidence": "Cargo.toml (nsh-core)",
+      "evidence": "Cargo.toml (nsh-core) + nsh.json",
       "discovered_at": "2026-12-10",
       "description": "Bridge between cloud-first agent development and your local machine: drive Claude, Codex, Antigravity and Pi from GitHub issues, run them in sandboxed local seats, review the PR."
     },
@@ -104,6 +104,13 @@
       "evidence": "Cargo.toml (nsh-core)",
       "discovered_at": "2026-12-10",
       "description": "capture the Lyrics screen of WeSing"
+    },
+    {
+      "repo": "duzyn/scoop-cn",
+      "url": "https://github.com/duzyn/scoop-cn",
+      "description": "中国用户能用的 Scoop 应用库，每日同步 Scoop 的官方库，代理应用的下载地址，加速应用的下载速度",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-14"
     },
     {
       "repo": "egoist/mygo",
@@ -274,6 +281,13 @@
       "description": "Builds of the Remux client for Android, macOS, Windows and Linux"
     },
     {
+      "repo": "lzwme/scoop-proxy-cn",
+      "url": "https://github.com/lzwme/scoop-proxy-cn",
+      "description": "适合中国大陆的 Scoop buckets 代理镜像库。从多个开源 bucket 仓库同步更新，包含应用 1.6w+。",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-14"
+    },
+    {
       "repo": "madcodelife/jot",
       "url": "https://github.com/madcodelife/jot",
       "description": "Quick notes and to-dos for macOS: double-press ⌥ to find or jot, plain Markdown files shared with your AI apps",
@@ -349,6 +363,20 @@
       "evidence": "Cargo.toml (nsh-core)",
       "discovered_at": "2026-12-10",
       "description": "A Clash/mihomo OpenHarmony client with a native ArkUI interface, powered by meow-rs and a Rust userspace TUN stack."
+    },
+    {
+      "repo": "rivy/scoop.bucket.scoop-main",
+      "url": "https://github.com/rivy/scoop.bucket.scoop-main",
+      "description": "Auto-mirror of scoopinstaller/scoop-main bucket",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-14"
+    },
+    {
+      "repo": "ScoopInstaller/Main",
+      "url": "https://github.com/ScoopInstaller/Main",
+      "description": "📦 The default bucket for Scoop.",
+      "evidence": "nsh.json",
+      "discovered_at": "2026-12-14"
     },
     {
       "repo": "smelt-ai/smelt",
